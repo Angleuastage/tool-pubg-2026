@@ -1,0 +1,8 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.go linguist-language=Go linguist-detectable=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.lua linguist-language=Lua linguist-detectable=true
+*.rb linguist-language=Ruby linguist-detectable=true
+*.sh linguist-language=Shell linguist-detectable=true
+# x5wt-4ff3
