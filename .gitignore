@@ -1,0 +1,8 @@
+# 6xp3-35ef58
+tmp/
+.DS_Store
+luac.out
+*.out
+*.gem
+.bundle/
+# pkng-5db1
